@@ -189,4 +189,6 @@
 {'name': 'outside', 'temp': 2.125, 'time': '15:49:08'},
 {'name': 'inside', 'temp': 0.75, 'time': '15:49:08'},
 {'name': 'outside', 'temp': 2.125, 'time': '15:59:10'},
-{'name': 'inside', 'temp': 0.625, 'time': '15:59:10'}
+{'name': 'inside', 'temp': 0.625, 'time': '15:59:10'},
+{'name': 'outside', 'temp': 2.187, 'time': '16:09:12'},
+{'name': 'inside', 'temp': 0.687, 'time': '16:09:12'}
